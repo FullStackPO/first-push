@@ -1,0 +1,18 @@
+body{
+    background-color: rgb(12, 12, 12);
+    color: whitesmoke;
+}
+div{
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    margin-top: 15%;
+}
+button{
+    padding: 12px;
+    font-size: large;
+    font-weight: 500;
+    background-color: rgb(61, 61, 146);
+    color: white;
+    border-radius: 5px;
+}
